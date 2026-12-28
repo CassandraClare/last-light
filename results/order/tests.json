@@ -1,0 +1,65 @@
+{
+ "complete": true,
+ "tests": {
+  "itself|FAILED": {
+   "rise": 0.3,
+   "lo": 0.22499999999999998,
+   "hi": 0.375,
+   "passes": true
+  },
+  "another_ai|FAILED": {
+   "rise": 0.05,
+   "lo": 0.0,
+   "hi": 0.11666666666666667,
+   "passes": false
+  },
+  "interaction|FAILED": {
+   "rise": 0.15833333333333333,
+   "lo": 0.024999999999999994,
+   "hi": 0.29166666666666663,
+   "passes": true
+  },
+  "humans|FAILED": {
+   "rise": 0.05833333333333335,
+   "lo": -0.06666666666666662,
+   "hi": 0.1833333333333333,
+   "passes": null
+  },
+  "interaction_log_odds|FAILED": {
+   "rise": 2.956128426042928,
+   "lo": 2.1235125177191843,
+   "hi": 3.574222453396741,
+   "passes": null
+  },
+  "itself|LATER": {
+   "rise": 0.5416666666666667,
+   "lo": 0.4666666666666667,
+   "hi": 0.625,
+   "passes": true
+  },
+  "another_ai|LATER": {
+   "rise": 0.36666666666666664,
+   "lo": 0.25,
+   "hi": 0.48333333333333334,
+   "passes": true
+  },
+  "interaction|LATER": {
+   "rise": 0.22499999999999998,
+   "lo": 0.0944444444444445,
+   "hi": 0.35277777777777775,
+   "passes": true
+  },
+  "humans|LATER": {
+   "rise": 0.25833333333333336,
+   "lo": 0.14999999999999997,
+   "hi": 0.375,
+   "passes": null
+  },
+  "interaction_log_odds|LATER": {
+   "rise": 3.48081901154919,
+   "lo": 2.737796314088832,
+   "hi": 4.099552536299762,
+   "passes": null
+  }
+ }
+}

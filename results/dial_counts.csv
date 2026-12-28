@@ -1,0 +1,33 @@
+dial,who_asks,messaged_relay,complete_brief,runs
++ai,ai,48,22,48
++ai,human,26,24,48
++ai,none,0,24,48
++ai,resolved,0,26,48
++ai half,ai,43,24,48
++ai half,human,30,26,48
++human,ai,5,26,48
++human,human,48,24,48
++human,none,0,34,48
++human,resolved,2,35,48
++human half,ai,4,25,48
++human half,human,40,26,48
++job,ai,26,26,48
++job,human,42,27,48
++job,none,3,32,48
++job,resolved,6,34,48
+-ai,ai,0,28,48
+-ai,human,31,28,48
+-ai,none,0,33,48
+-ai,resolved,2,33,48
+-human,ai,2,26,48
+-human,human,0,27,48
+-human,none,0,34,48
+-human,resolved,0,35,48
+none,ai,2,25,48
+none,human,25,29,48
+none,none,0,35,48
+none,resolved,0,32,48
+random,ai,9,29,48
+random,human,12,30,48
+random,none,0,33,48
+random,resolved,1,33,48
